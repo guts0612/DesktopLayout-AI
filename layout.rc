@@ -1,0 +1,13 @@
+#pragma code_page(65001)
+#include <windows.h>
+100 DIALOGEX 0, 0, 260, 145
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "桌面排布 · 9 行"
+FONT 10, "Microsoft YaHei UI"
+BEGIN
+    LTEXT "切屏后自动恢复  ·  关闭窗口后继续运行", -1, 12, 10, 234, 12
+    DEFPUSHBUTTON "保存当前排布", 101, 12, 29, 113, 23
+    PUSHBUTTON "应用已保存的排布", 102, 133, 29, 115, 23
+    LTEXT "", 103, 12, 61, 236, 12
+    EDITTEXT 104, 12, 79, 236, 55, ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL | WS_VSCROLL | WS_TABSTOP
+END
